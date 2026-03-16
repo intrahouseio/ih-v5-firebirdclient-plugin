@@ -1,0 +1,21 @@
+{
+  "name": "firebird",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js"
+  },
+  "dependencies": {
+    "ibm866": "^3.0.4",
+    "iconv-lite": "^0.6.3",
+    "node-firebird": "^1.1.9"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.4"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

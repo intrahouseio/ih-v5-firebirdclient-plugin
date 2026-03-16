@@ -1,0 +1,6 @@
+{
+    "id":"firebirdclient",
+    "description":"Плагин SQL запросов к Firebird Server",
+    "cross":true,
+	"version":"5.0.1"
+}
